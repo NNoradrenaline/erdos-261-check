@@ -21,7 +21,7 @@ This is a finite computation. It does **not** prove the statement for all n, and
 | Yi Yu, [Zenodo 25020963](https://zenodo.org/records/25020963), v3 (abstract: "n ≤ 10⁶") | n ≤ 10⁶ |
 | This repository | n ≤ 10⁸ |
 
-We read only the abstract of Yu's v3, and later versions are access-restricted, so a larger check may already exist. The last two sources in the table also describe the problem through an orbit. What we did not find elsewhere is the merging sweep below.
+We read only the abstract of Yu's v3, and later versions are access-restricted, so a larger check may already exist. Both open-math-agents #3193 and Yu also describe the problem through an orbit. What we did not find elsewhere is the merging sweep below.
 
 ## Method
 
