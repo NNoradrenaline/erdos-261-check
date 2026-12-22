@@ -1,0 +1,4 @@
+m=200000000 open=66618766 smallest_open=1743073 paths=4 events=100026866 t=158.4s
+m=400000000 open=63877873 smallest_open=1743073 paths=2 events=100026873 t=159.8s
+m=800000000 open=0 smallest_open=0 paths=0 events=100026874 t=161.1s
+m=800000000 open=0 smallest_open=0 paths=0 events=100026874 t=161.5s
